@@ -32,31 +32,31 @@ public class Astronaut {
     public Astronaut(int pXpos, int pYpos) {
         xpos = pXpos;
         ypos = pYpos;
-        dx =1;
-        dy =0;
+        dx = 1;
+        dy = 0;
         width = 60;
         height = 60;
         isAlive = true;
-        hitbox = new Rectangle(xpos,ypos,width,height);
- 
+        hitbox = new Rectangle(xpos, ypos, width, height);
+
     } // constructor
 
     //The move method.  Everytime this is run (or "called") the hero's x position and y position change by dx and dy
     public void bounce() {
-        if(xpos>1000){
-            dx= -dx;
+        if (xpos > 1000) {
+            dx = -dx;
         }
-         if(xpos<0){
-             dx=-dx;
-         }   if(ypos<650){
-            dy=-dy;
-            if(ypos<0){
-                dy=-dy;
+        if (xpos < 0) {
+            dx = -dx;
+        }
+        if (ypos < 650) {
+            dy = -dy;
+            if (ypos < 0) {
+                dy = -dy;
 
 
-
-
- 
+            }
+        }
     }
 }
 
