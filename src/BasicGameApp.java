@@ -76,7 +76,7 @@ public class BasicGameApp implements Runnable {
         BackDrop  = Toolkit.getDefaultToolkit().getImage("BACK.jpg");
         KingPic = Toolkit.getDefaultToolkit().getImage("King.png");
         Henry = new King(90,200);
-        // Henry Brown
+        // Henry
 
 
 
