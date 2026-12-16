@@ -73,9 +73,10 @@ public class BasicGameApp implements Runnable {
         BlueCarPic = Toolkit.getDefaultToolkit().getImage("Blue Car.png");
 		juicy = new Monster(10,100);
         fufu =  new BlueCar(60,600);
+        Henry = new King(90,200);
         BackDrop  = Toolkit.getDefaultToolkit().getImage("BACK.jpg");
         KingPic = Toolkit.getDefaultToolkit().getImage("King.png");
-        Henry = new King(90,200);
+
         // Henry
 
 
@@ -103,7 +104,7 @@ public class BasicGameApp implements Runnable {
 
 
 	public void moveThings()
-	{
+	{ 
       //calls the move( ) code in the objects
 		//astro.move();
 
@@ -160,7 +161,11 @@ public class BasicGameApp implements Runnable {
         g.drawImage(BackDrop,0,0,1000,700,null);
 		g.drawImage(monsterPic, juicy.xpos, juicy.ypos, juicy.width, juicy.height, null);
         g.drawImage(BlueCarPic,fufu.Bxpos, fufu.Hypos, fufu.width, fufu.height, null);
-        g.drawImage(KingPic,Henry.Bxpos, Henry.Hypos, Henry.width, Henry.height, null);
+       g.drawImage(KingPic,Henry.xpos, Henry.ypos, Henry.width, Henry.height, null);
+        //g.drawImage(KingPic,0, 0, 100, 100, null);
+
+
+
         g.dispose();
 		bufferStrategy.show();
 
