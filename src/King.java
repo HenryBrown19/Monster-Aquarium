@@ -13,6 +13,7 @@ public class King {
     public boolean isAlive;
     public Rectangle hitbox;
     public boolean isCarshing;
+    // Henry
 
     //a boolean to denote if the hero is alive or dead.
 
