@@ -38,11 +38,17 @@ public class BasicGameApp implements Runnable {
    public JPanel panel;
    
 	public BufferStrategy bufferStrategy;
-	public Image astroPic;
+    public Image monsterPic;
+    public Image BlueCarPic;
+    public Image BackDrop;
+    public Image KingPic;
 
    //Declare the objects used in the program
    //These are things that are made up of more than one variable type
-	private Astronaut astro;
+	public Monster juicy;
+    public BlueCar fufu;
+    public King Henry;
+
 
 
    // Main method definition
@@ -62,9 +68,15 @@ public class BasicGameApp implements Runnable {
       setUpGraphics();
        
       //variable and objects
-      //create (construct) the objects needed for the game and load up 
-		astroPic = Toolkit.getDefaultToolkit().getImage("astronaut.png"); //load the picture
-		astro = new Astronaut(10,100);
+      //create (construct) the objects needed for the game and load up
+        monsterPic = Toolkit.getDefaultToolkit().getImage("Monster.png");
+        BlueCarPic = Toolkit.getDefaultToolkit().getImage("Blue Car.png");
+		juicy = new Monster(10,100);
+        fufu =  new BlueCar(60,600);
+        BackDrop  = Toolkit.getDefaultToolkit().getImage("BACK.jpg");
+        KingPic = Toolkit.getDefaultToolkit().getImage("King.png");
+        Henry = new King(90,200);
+
 
 
 	}// BasicGameApp()
@@ -97,7 +109,7 @@ public class BasicGameApp implements Runnable {
 	}
 	
    //Pauses or sleeps the computer for the amount specified in milliseconds
-   public void pause(int time ){
+   public void pause(int time){
    		//sleep
 			try {
 				Thread.sleep(time);
@@ -143,10 +155,13 @@ public class BasicGameApp implements Runnable {
 		g.clearRect(0, 0, WIDTH, HEIGHT);
 
       //draw the image of the astronaut
-		g.drawImage(astroPic, astro.xpos, astro.ypos, astro.width, astro.height, null);
 
-		g.dispose();
-
+        g.drawImage(BackDrop,0,0,1000,700,null);
+		g.drawImage(monsterPic, juicy.xpos, juicy.ypos, juicy.width, juicy.height, null);
+        g.drawImage(BlueCarPic,fufu.Bxpos, fufu.Hypos, fufu.width, fufu.height, null);
+        g.drawImage(KingPic,Henry.Bxpos, Henry.Hypos, Henry.width, Henry.height, null);
+        g.dispose();
 		bufferStrategy.show();
+
 	}
 }
